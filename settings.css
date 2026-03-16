@@ -1,0 +1,210 @@
+/* =========================
+   SETTINGS PAGE CSS
+   Glassmorphism + Animated Background
+========================= */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* =========================
+   Animated Gradient Background
+========================= */
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: linear-gradient(-45deg, #667eea, #764ba2, #f7797d, #ffcc70);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+/* =========================
+   Particles Canvas
+========================= */
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* =========================
+   Sidebar
+========================= */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+}
+.sidebar h2 {
+    color: #00ffcc;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.sidebar nav a {
+    display: block;
+    color: white;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.sidebar nav a.active,
+.sidebar nav a:hover {
+    background: rgba(0,255,204,0.3);
+}
+
+/* Profile in Sidebar */
+.profile-sidebar {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 10px;
+}
+.profile-sidebar img {
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+}
+.profile-sidebar span {
+    flex: 1;
+    color: #00ffcc;
+    font-weight: 500;
+}
+.profile-sidebar .logout-link {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.profile-sidebar .logout-link:hover {
+    color: #ff1a1a;
+}
+
+/* =========================
+   Main Content
+========================= */
+.main-content {
+    margin-left: 240px;
+    padding: 30px;
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+.hero-subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Glass Container */
+.glass {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+    transition: transform 0.3s;
+}
+.glass:hover {
+    transform: translateY(-5px);
+}
+
+/* Settings Forms */
+.settings-container {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.form-settings h3 {
+    color: #00ffcc;
+    margin-bottom: 10px;
+}
+.form-settings input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+.form-settings input:focus {
+    border-color: #00ffcc;
+    box-shadow: 0 0 8px rgba(0,255,204,0.5);
+}
+.form-settings button {
+    background: #00ffcc;
+    color: #1e1e1e;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.form-settings button:hover {
+    background: #00e6b8;
+}
+
+/* Responsive */
+@media(max-width: 900px){
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        margin-bottom: 20px;
+    }
+}

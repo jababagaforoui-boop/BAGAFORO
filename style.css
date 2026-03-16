@@ -1,0 +1,34 @@
+/* Settings container */
+.settings-container{
+    max-width:600px;
+    margin:20px auto;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.form-settings{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.form-settings input{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:14px;
+}
+.form-settings button{
+    background:#00ffcc;
+    color:#1e1e1e;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+.form-settings button:hover{
+    background:#00e6b8;
+}

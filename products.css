@@ -1,0 +1,5 @@
+/* Copy all styles from users.css and reuse for products page */
+@import url('users.css'); /* Optional: reuse the same glass + sidebar + table + modal styles */
+
+/* Only override colors if needed */
+h2{color:#00ffcc;}
